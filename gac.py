@@ -4,6 +4,8 @@ import subprocess
 from datetime import datetime, timedelta
 from random import randint
 
+import utils.transport
+import utils.session
 # Start 1 year ago
 start_date = datetime.now() - timedelta(days=365)
 now = datetime.now()
